@@ -19,8 +19,8 @@ Public seamless-looping background audio tracks mastered for Vapi phone personas
     - **Two Small Wine Glasses Clinking Sound** by olehenriksen: https://freesound.org/people/olehenriksen/sounds/771254/
     - **Glass Clink2** by RoyalRose: https://freesound.org/people/RoyalRose/sounds/560297/
     - **Glass Clink Free** by AardsReal: https://freesound.org/people/AardsReal/sounds/842180/
-  - Processing: rumble below 120 Hz removed, ends crossfaded over 3 s so it loops without a seam, levelled for phone playback, loudest bursts softened. Made from Freesound's MP3 previews. This derived file is also released as CC0 1.0.
-  - Format: mono 44.1 kHz, 16-bit WAV, 69.5 s seamless loop, -34.0 dBFS RMS, -15.3 dBFS peak.
+  - Processing: rumble below 120 Hz removed, ends crossfaded over 3 s so it loops without a seam, levelled for phone playback, loudest bursts softened, quietest lulls lifted a little so the sound does not drop out on 3-way conference calls. Made from Freesound's MP3 previews. This derived file is also released as CC0 1.0.
+  - Format: mono 44.1 kHz, 16-bit WAV, 69.5 s seamless loop, -34.0 dBFS RMS, -15.4 dBFS peak.
 - `marty-comedy-bar-v1.wav` — superseded (it was synthesized, and over a phone it sounded like white noise). Kept because Vapi caches background audio by URL.
   - v1 was: quiet bar / comedy-club room murmur with occasional glass clinks. No music, no intelligible speech, no laughter.
   - Derived from **Cafe Murmur Loop** by Mildly Useless (CC0 1.0): https://mildlyuseless.com/res/ambience-cafe-murmur-loop
