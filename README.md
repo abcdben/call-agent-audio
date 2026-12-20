@@ -33,17 +33,19 @@ Public seamless-looping background audio tracks mastered for Vapi phone personas
 
 Short clips of a real audience. All are real recordings from Freesound, all CC0 1.0, trimmed, faded and levelled to sit a little above the bar ambience and well below Marty's voice. Mono 44.1 kHz, 16-bit WAV. These derived files are also released as CC0 1.0.
 
+Levels (v2): active RMS about -36 to -38 dBFS, peaks below -16 dBFS. Measured on a test call, the first versions (v1, about 7 dB louder, since deleted) came through as loud as Marty's voice, so v2 was turned down to land about 7 dB under it.
+
 | File | Length | What it is | Source |
 | --- | --- | --- | --- |
-| `marty-crowd-laugh-1-v1.wav` | 2.3 s | Comedy-show audience laughing | **live audience comedy show genuine laughter_moderate** by HowardV: https://freesound.org/people/HowardV/sounds/581528/ |
-| `marty-crowd-laugh-2-v1.wav` | 2.4 s | Small crowd laughing | **Voice_Crowd_Small_Expression_Laugh_Stereo** by Nox_Sound: https://freesound.org/people/Nox_Sound/sounds/752711/ |
-| `marty-crowd-laugh-3-v1.wav` | 2.4 s | Small crowd laughing at a dad joke | **Laugh 1 pun dad joke** by jayfrosting: https://freesound.org/people/jayfrosting/sounds/333403/ |
-| `marty-crowd-chuckle-1-v1.wav` | 1.9 s | Short chuckle from a crowd | **AF Crowd Small Laugh_2** by mglennsound: https://freesound.org/people/mglennsound/sounds/678669/ |
-| `marty-crowd-chuckle-2-v1.wav` | 1.8 s | Short chuckle from a crowd | **AF Crowd Small Laugh_3** by mglennsound: https://freesound.org/people/mglennsound/sounds/678670/ |
-| `marty-crowd-chuckle-3-v1.wav` | 1.3 s | Weak chuckle | **AF Crowd Small Laugh** by mglennsound: https://freesound.org/people/mglennsound/sounds/678668/ |
-| `marty-crowd-chuckle-4-v1.wav` | 2.0 s | Polite laugh | **CRWDLaff_Short Polite Laugh 03** by ShangusBurger (Shane Vincent, GameSoundCon 2024 walla): https://freesound.org/people/ShangusBurger/sounds/764289/ |
-| `marty-crowd-groan-1-v1.wav` | 2.2 s | Crowd groaning | **CRWDReac_Crowd Groan In Disagreement** by ShangusBurger: https://freesound.org/people/ShangusBurger/sounds/764321/ |
-| `marty-crowd-groan-2-v1.wav` | 2.1 s | Crowd groaning (later part of the same recording) | same as above |
-| `marty-crowd-clap-1-v1.wav` | 1.5 s | One person clapping a few times | **Solo Clap** by OwlStorm: https://freesound.org/people/OwlStorm/sounds/151219/ |
-| `marty-crowd-cough-1-v1.wav` | 1.4 s | One man coughs | **cough-male** by klangfabrik: https://freesound.org/people/klangfabrik/sounds/692020/ |
-| `marty-crowd-cough-2-v1.wav` | 1.2 s | One man coughs | **Cough** by tiptoe84: https://freesound.org/people/tiptoe84/sounds/155905/ |
+| `marty-crowd-laugh-1-v2.wav` | 2.3 s | Comedy-show audience laughing | **live audience comedy show genuine laughter_moderate** by HowardV: https://freesound.org/people/HowardV/sounds/581528/ |
+| `marty-crowd-laugh-2-v2.wav` | 2.4 s | Small crowd laughing | **Voice_Crowd_Small_Expression_Laugh_Stereo** by Nox_Sound: https://freesound.org/people/Nox_Sound/sounds/752711/ |
+| `marty-crowd-laugh-3-v2.wav` | 2.4 s | Small crowd laughing at a dad joke | **Laugh 1 pun dad joke** by jayfrosting: https://freesound.org/people/jayfrosting/sounds/333403/ |
+| `marty-crowd-chuckle-1-v2.wav` | 1.9 s | Short chuckle from a crowd | **AF Crowd Small Laugh_2** by mglennsound: https://freesound.org/people/mglennsound/sounds/678669/ |
+| `marty-crowd-chuckle-2-v2.wav` | 1.8 s | Short chuckle from a crowd | **AF Crowd Small Laugh_3** by mglennsound: https://freesound.org/people/mglennsound/sounds/678670/ |
+| `marty-crowd-chuckle-3-v2.wav` | 1.3 s | Weak chuckle | **AF Crowd Small Laugh** by mglennsound: https://freesound.org/people/mglennsound/sounds/678668/ |
+| `marty-crowd-chuckle-4-v2.wav` | 2.0 s | Polite laugh | **CRWDLaff_Short Polite Laugh 03** by ShangusBurger (Shane Vincent, GameSoundCon 2024 walla): https://freesound.org/people/ShangusBurger/sounds/764289/ |
+| `marty-crowd-groan-1-v2.wav` | 2.2 s | Crowd groaning | **CRWDReac_Crowd Groan In Disagreement** by ShangusBurger: https://freesound.org/people/ShangusBurger/sounds/764321/ |
+| `marty-crowd-groan-2-v2.wav` | 2.1 s | Crowd groaning (later part of the same recording) | same as above |
+| `marty-crowd-clap-1-v2.wav` | 1.5 s | One person clapping a few times | **Solo Clap** by OwlStorm: https://freesound.org/people/OwlStorm/sounds/151219/ |
+| `marty-crowd-cough-1-v2.wav` | 1.4 s | One man coughs | **cough-male** by klangfabrik: https://freesound.org/people/klangfabrik/sounds/692020/ |
+| `marty-crowd-cough-2-v2.wav` | 1.2 s | One man coughs | **Cough** by tiptoe84: https://freesound.org/people/tiptoe84/sounds/155905/ |
