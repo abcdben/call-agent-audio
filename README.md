@@ -37,7 +37,7 @@ Short clips of a real audience. All are real recordings from Freesound, all CC0 
 
 Processing: trimmed and faded; rumble below 120 Hz and everything above 7 kHz removed to match the bar recording; loud peaks softened. The close-miked single sounds (the man, the woman, the clap, the coughs) also have a short synthetic room tail (about 0.4 s) added so they sound like they are in the bar rather than pasted on top. Made from Freesound's MP3 previews.
 
-Levels (v4): whole-clip RMS from -32.5 dBFS (big laugh) to -40 dBFS (single clap), peaks below -13 dBFS. Measured on a test call with the bar loop playing (about -42 dBFS on the line) the clips land between about 3 dB (chuckle, cough) and 8 dB (big laugh) above the bar, and below Marty's voice (about -32 dBFS). The bar loop keeps playing underneath a clip: Vapi does not duck or stop the background sound while a clip plays (measured with a silent clip), so no ambience is mixed into the clips themselves. Earlier versions (v1 to v3, since deleted) were level experiments.
+Levels (v4): whole-clip RMS from -32.5 dBFS (big laugh) to -37 dBFS (single clap), peaks below -11 dBFS. Measured on a test call with the bar loop playing (about -42 dBFS on the line) the clips land between about 3 dB (chuckle, cough) and 8 dB (big laugh) above the bar, and below Marty's voice (about -32 dBFS). The bar loop keeps playing underneath a clip: Vapi does not duck or stop the background sound while a clip plays (measured with a silent clip), so no ambience is mixed into the clips themselves. Earlier versions (v1 to v3, since deleted) were level experiments.
 
 | File | Length | What it is | Source |
 | --- | --- | --- | --- |
@@ -56,6 +56,6 @@ Levels (v4): whole-clip RMS from -32.5 dBFS (big laugh) to -40 dBFS (single clap
 | `marty-crowd-woman-2-v4.wav` | 2.0 s | One woman laughing | **woman laughing, iMac mic** by sammyj23: https://freesound.org/people/sammyj23/sounds/857107/ |
 | `marty-crowd-groan-1-v4.wav` | 2.2 s | Crowd groaning | **CRWDReac_Crowd Groan In Disagreement** by ShangusBurger: https://freesound.org/people/ShangusBurger/sounds/764321/ |
 | `marty-crowd-groan-2-v4.wav` | 2.1 s | Crowd groaning (later part of the same recording) | same as above |
-| `marty-crowd-clap-1-v4.wav` | 2.0 s | One person clapping a few times | **Solo Clap** by OwlStorm: https://freesound.org/people/OwlStorm/sounds/151219/ |
+| `marty-crowd-clap-1-v5.wav` | 2.0 s | One person clapping a few times | **Solo Clap** by OwlStorm: https://freesound.org/people/OwlStorm/sounds/151219/ |
 | `marty-crowd-cough-1-v4.wav` | 1.8 s | One man coughs | **cough-male** by klangfabrik: https://freesound.org/people/klangfabrik/sounds/692020/ |
 | `marty-crowd-cough-2-v4.wav` | 1.6 s | One man coughs | **Cough** by tiptoe84: https://freesound.org/people/tiptoe84/sounds/155905/ |
