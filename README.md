@@ -9,6 +9,21 @@ Public seamless-looping background audio tracks mastered for Vapi phone personas
 - `glenda-cozy-fireplace.wav` — Red Library crackling fireplace + 1907 *Southern Roses Waltz* antique parlor Victrola
 - `clara-fairytale-harp.wav` — Solo concert harp (*The Harp That Once Thro' Tara's Halls*) + castle hall shimmer & breeze
 
+## Glenda (cozy fireplace / old-timey parlor)
+
+Two layers: a crackling fire, and a 1907 waltz playing on a Victrola across the room.
+
+- `glenda-cozy-fireplace-v3.wav` — **current.** The same loop as v2 with only the fire turned down by **9 dB**. The waltz is at exactly the level it had in v2 (the same recording, processing and gain). Nothing was re-recorded or filtered: the loop was rebuilt from the original layers with one number changed.
+  - Fire: **Small Crackling Fire** (bed) and **Clear Crackling Flames** (eight short extra bursts), Red Library sound effects, Internet Archive, Public Domain Mark 1.0: https://archive.org/details/Red_Library_Fire
+  - Music: **Southern Roses Waltz** (1907 recording), Library of Congress National Jukebox via Internet Archive, Public Domain Mark 1.0: https://archive.org/details/loc-jukebox-125528-southern-roses-waltz
+  - Format: mono 16 kHz, 16-bit WAV, 92 s seamless loop, -36.9 dBFS RMS, -24.9 dBFS peak (v2 was -32.5 / -22.0; the drop is all fire).
+  - Balance, measured on the separate layers: at full bandwidth the fire was 5.5 dB louder than the waltz in v2 and is 3.5 dB quieter than it in v3. Band-limited like a phone line (300 to 3400 Hz) the fire was 1.4 dB louder than the waltz and is now 7.6 dB quieter. The loudest crackle peaks went from about 5 dB above the loudest music peaks to about 4 dB below them.
+  - To change the balance: edit `FIRE_GAIN_DB` in `build-glenda-v3.py` (0 gives the v2 balance) and publish under a new file name.
+- `glenda-cozy-fireplace-v3-conference.wav` — v3 with the whole mix 4 dB louder (-32.9 dBFS RMS), same balance. Used automatically on 3-way (Twilio conference) calls only. With the fire turned down, v3 would sit at about -47 dBFS on the line, too close to the level (about -49 dBFS for 2.5 s) at which the conference mixer mutes a quiet participant; this version sits at about -43 dBFS, the same margin as the other loops.
+- `glenda-cozy-fireplace-v2.wav` — superseded (fire too loud). Kept because Vapi caches background audio by URL, and as the way back.
+- `glenda-cozy-fireplace.wav` — v1, the same mix as v2 but 13 dB louder overall. Superseded.
+- `build-glenda-v3.py` — the build script, with the source URLs. It reproduces v2 when `FIRE_GAIN_DB` is 0.
+
 ## Marty Zingerman (bad stand-up comedian)
 
 - `marty-comedy-bar-v3.wav` — **current.** A real pub recording: people talking indistinctly, with glasses clinking now and then. No music, no words you can make out.
