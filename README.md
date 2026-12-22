@@ -24,6 +24,25 @@ Two layers: a crackling fire, and a 1907 waltz playing on a Victrola across the 
 - `glenda-cozy-fireplace.wav` — v1, the same mix as v2 but 13 dB louder overall. Superseded.
 - `build-glenda-v3.py` — the build script, with the source URLs. It reproduces v2 when `FIRE_GAIN_DB` is 0.
 
+## Suson Wong (grocery store produce department)
+
+- `suson-grocery-store-v1.wav` — **current.** A real supermarket with shoppers murmuring, and every few seconds one separate, recognisable store sound: produce bags rustling, a shopping cart rolling past, crates being set down, a few scanner beeps from a checkout across the store, a PA chime with a muffled announcement, a receipt printer. No music, no words you can make out. Everything is a real recording from Freesound, all CC0 1.0 (public domain dedication, free for any use, no credit required).
+  - The bed:
+    - **Supermarket Ambience** by neilraouf (a supermarket in Switzerland): https://freesound.org/people/neilraouf/sounds/617520/
+    - **supermarket ambience** by waweee (a supermarket in the centre of Prague, full of people; the low murmur): https://freesound.org/people/waweee/sounds/370969/
+  - Twelve events in the 80 seconds, at irregular spacing:
+    - Produce bags (3 s, 47 s, 75 s): **Plastic bags rustling** by Caitlin_100: https://freesound.org/people/Caitlin_100/sounds/365520/ and **Plastic Grocery Bag Foley** by UnplugTheFridge: https://freesound.org/people/UnplugTheFridge/sounds/531073/
+    - Shopping cart rolling past (18 s, and further off at 62 s): **Shopping Cart 01** by Sonicorchestra (recorded in a store): https://freesound.org/people/Sonicorchestra/sounds/434885/
+    - Crates set down and stacked (28 s, 70 s): **kitchen restaurant plastic crates handling stack** by kyles: https://freesound.org/people/kyles/sounds/637634/
+    - Checkout across the store, three or four scanner beeps each time (10 s, 53 s): two short pieces of the Swiss supermarket recording above, given a room tail
+    - Receipt printer across the store (57 s): **Receipt printer at checkout** by Soundscape_Leuphana (recorded in a supermarket): https://freesound.org/people/Soundscape_Leuphana/sounds/210094/
+    - PA chime (36 s): **Store Public Addess Chimes2** by nigelcoop: https://freesound.org/people/nigelcoop/sounds/238428/ followed by a muffled announcement (39 s), 4.6 s of the PA in **Supermarket Ambience** by rocketchicken: https://freesound.org/people/rocketchicken/sounds/421858/ narrowed to 350 to 1300 Hz and drowned in room tail so that only the sound of a PA is left
+  - Processing: rumble below about 220 Hz removed; the Swiss recording's own scanner beeps (one every couple of seconds) turned down 14 dB so the checkout is not a constant beeping; loudest clatters softened and lulls lifted a little; each event levelled so its loudest moment is 3 to 6 dB above the bed in the phone band (300 to 3400 Hz); ends crossfaded over 3 s so it loops without a seam, with no event across the loop point. Made from Freesound's MP3 previews. This derived file is also released as CC0 1.0.
+  - Format: mono 44.1 kHz, 16-bit WAV, 80 s seamless loop, -32.0 dBFS RMS, -12.0 dBFS peak. Band-limited like a phone line: -33.8 dBFS RMS; the bed sits at about -34.5 and the loudest event moment at -28.7.
+  - Checked by playing the whole loop, 12 dB louder than it is in the file, into the speech recogniser the app uses (Deepgram nova-3): it heard no words.
+  - 3-way calls: the quietest 2.5 s stretch of the file still reaches -34.4 dBFS (about -44 on the line, since Vapi plays background audio roughly 10 dB under the file), the same margin as Marty's bar loop above the level (about -49 dBFS for 2.5 s) at which a Twilio conference mutes a quiet participant. No separate conference version is needed.
+- `build-suson-grocery-v1.py` — the build script, with the source URLs, the timing of every event and how far each sits above the bed. Needs numpy, scipy and macOS `afconvert`.
+
 ## Marty Zingerman (bad stand-up comedian)
 
 - `marty-comedy-bar-v3.wav` — **current.** A real pub recording: people talking indistinctly, with glasses clinking now and then. No music, no words you can make out.
