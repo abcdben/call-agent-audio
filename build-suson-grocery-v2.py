@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds suson-grocery-store-v1.wav: Suson Wong's grocery store / produce aisle background loop.
+"""Builds suson-grocery-store-v2.wav: Suson Wong's grocery store / produce aisle background loop.
 
 Everything in it is a real recording from Freesound, all CC0 1.0 (public domain dedication).
 Nothing is synthesized except a short room tail used to push the checkout sounds, the PA and
@@ -12,8 +12,8 @@ scanner beeps from a checkout across the store, a PA chime with a muffled announ
 receipt printer. No music. No words you can make out.
 
 Needs: python3 with numpy and scipy, and macOS `afconvert` (to decode the MP3 previews).
-Run:   python3 build-suson-grocery-v1.py            (downloads sources into ./suson-src)
-Output: suson-grocery-store-v1.wav (mono 44.1 kHz 16-bit, 80 s seamless loop, -32.0 dBFS RMS)
+Run:   python3 build-suson-grocery-v2.py            (downloads sources into ./suson-src)
+Output: suson-grocery-store-v2.wav (mono 44.1 kHz 16-bit, 80 s seamless loop, -32.0 dBFS RMS)
 
 To change the balance edit EVENTS (the last number on each line is how many dB the event's
 loudest moment sits above the bed, measured in the phone band) or TARGET_RMS_DB, and publish
@@ -28,7 +28,7 @@ from scipy import signal
 R = 44100
 LOOP_S = 80.0
 TARGET_RMS_DB = -32.0
-OUT = "suson-grocery-store-v1.wav"
+OUT = "suson-grocery-store-v2.wav"
 STORE_BEEP_CUT_DB = float(os.environ.get("BEEPCUT", 14))
 MURMUR_OVER_STORE_DB = float(os.environ.get("MUR", -2))
 LEVEL_OUT = float(os.environ.get("LEV", 0.35))
@@ -177,11 +177,13 @@ N = int(LOOP_S * R)
 #    crossfades, starting part-way in. Its own scanner beeps (about 1.1 kHz, every couple of
 #    seconds) are turned right down so the checkout is not a constant beeping; the beeps you
 #    do hear are the two short "checkout" events below, taken from the same recording.
-store = filt(cut("617520", 0.3, 55.8), lo=220)
+# The first 3.6 s are left out: someone speaks close to the microphone there, and on a test call
+# Vapi's transcript picked it up as a word (that was v1).
+store = filt(cut("617520", 3.6, 55.8), lo=220)
 store = notch(store, 1110, STORE_BEEP_CUT_DB, q=9)
 store = soften(store, 11, ratio=0.6)
 store = xfade_join(xfade_join(store, store, 3.0), store, 3.0)
-store = seamless(store[int(28 * R):], N, 3.0)
+store = seamless(store[int(10 * R):], N, 3.0)
 
 # 2) A second supermarket, full of people (Prague): the low murmur of shoppers. Not English,
 #    and kept low so no words come through. It is 47 s long, so it is also laid twice.
